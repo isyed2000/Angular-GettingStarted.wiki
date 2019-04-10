@@ -1,0 +1,1 @@
+Here I will put my notes for important features and functionality of Angular 2/6.
